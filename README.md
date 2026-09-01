@@ -4,10 +4,7 @@ This project predicts diabetes risk using health-related features from an existi
 
 ## Current Progress
 
-Day 1:
-- Created project folder structure
-- Loaded the diabetes dataset using pandas
-- Printed the first few rows, dataset information, and summary statistics
+Finished
 
 ## Project Structure
 
