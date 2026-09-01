@@ -6,7 +6,6 @@ This project predicts diabetes risk using health-related features from an existi
 
 Day 1:
 - Created project folder structure
-- Installed basic Python libraries
 - Loaded the diabetes dataset using pandas
 - Printed the first few rows, dataset information, and summary statistics
 
